@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Superheroes</string>
+    <string name="hero1">Scarlet Witch</string>
+    <string name="description1">Wanda Maximoff, más conocida como la Bruja Escarlata (Scarlet Witch),
+        es una de las superheroínas más poderosas y complejas del universo de Marvel.
+        Su historia y origen varían significativamente entre los cómics y el Universo Cinematográfico de Marvel (UCM),</string>
+    <string name="hero2">Vision</string>
+    <string name="description2">Visión es un sintezoide, un androide avanzado con conciencia,
+        que ha sido un miembro fundamental de los Vengadores en el universo de Marvel,
+        tanto en los cómics como en el Universo Cinematográfico de Marvel (UCM).
+        Es conocido por su relación romántica con la Bruja Escarlata, Wanda Maximoff.</string>
+    <string name="hero3">Lady Dead</string>
+    <string name="description3">El personaje que buscas se llama Lady Muerte (Lady Death),
+        una entidad cósmica del universo Marvel que encarna el concepto de la muerte.
+        No debe confundirse con la superheroína de cómics de Chaos! Comics, que también se llama Lady Death.</string>
+    <string name="hero4">Jean Grey</string>
+    <string name="description4">Jean Grey es uno de los personajes mutantes más poderosos y emblemáticos del universo Marvel,
+        y una de las figuras centrales en la mitología de los X-Men. Es una mutante de nivel Omega,
+        lo que significa que su poder telepático y telequinético tiene un potencial ilimitado.
+        También es conocida por su conexión con la Fuerza Fénix,
+        una entidad cósmica que a menudo ha amplificado sus habilidades a un nivel divino. </string>
+    <string name="hero5">Ironman</string>
+    <string name="description5">Iron Man es la identidad de superhéroe de Anthony Edward "Tony" Stark,
+        un genio, multimillonario, filántropo y playboy,
+        conocido tanto en los cómics de Marvel como en el Universo Cinematográfico de Marvel (UCM). </string>
+    <string name="hero6">Doctor Strange</string>
+    <string name="description6">El Doctor Strange es Stephen Strange, un neurocirujano brillante pero arrogante que se convierte en el Hechicero Supremo,
+        el principal protector de la Tierra contra amenazas místicas y mágicas.
+        Su personaje fue creado por Stan Lee y Steve Ditko,
+        apareciendo por primera vez en los cómics de Marvel en 1963.</string>
+    <string name="hero7">Agatha Harkness</string>
+    <string name="description7">Agatha Harkness es una poderosa bruja, con un pasado centenario,
+        que ha jugado roles importantes tanto en los cómics de Marvel como en el Universo Cinematográfico de Marvel (UCM).
+        Conocida por su inmensa habilidad y su carácter a menudo ambiguo, ha sido mentora,
+        antagonista y aliada de algunos de los héroes más poderosos.</string>
+    <string name="hero8">Magneto</string>
+    <string name="description8">Magneto, cuyo nombre de nacimiento es Max Eisenhardt,
+        es un personaje de Marvel Comics con una de las historias más complejas y trágicas del universo de los X-Men.
+        Es un mutante con la capacidad de controlar campos magnéticos,
+        lo que lo convierte en uno de los seres más poderosos de la Tierra.</string>
+    <string name="hero9">Black Widow</string>
+    <string name="description9">Black Widow es el nombre clave utilizado por varias agentes de élite, pero la más conocida es Natasha Romanoff. Su historia,
+        que la lleva de espía rusa a superheroína, ha sido explorada tanto en los cómics de Marvel como en el Universo Cinematográfico de Marvel (UCM),
+        con algunas diferencias clave entre ambas versiones. </string>
+    <string name="hero10">Susan Storm</string>
+    <string name="description10">Susan Storm, también conocida como la Mujer Invisible (Invisible Woman),
+        es uno de los miembros fundadores de los Cuatro Fantásticos, un equipo de superhéroes de Marvel Comics.
+        A menudo considerada el corazón del equipo, es una de las heroínas más poderosas del universo de Marvel.</string>
+    <string name="hero11">Spiderman</string>
+    <string name="description11">Spider-Man es uno de los personajes más icónicos y populares de Marvel Comics,
+        conocido principalmente como el adolescente Peter Parker. Tras ser mordido por una araña radiactiva o genéticamente modificada,
+        Peter obtiene poderes arácnidos que utiliza para luchar contra el crimen, guiado por la máxima de su tío Ben:
+        "Un gran poder conlleva una gran responsabilidad".</string>
+</resources>
